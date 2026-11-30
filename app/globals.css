@@ -2460,3 +2460,63 @@ body,
     min-height: 44px;
   }
 }
+
+/* Trial-period feedback button (see app/feedback-button.tsx). */
+.feedback-fab {
+  position: fixed;
+  z-index: 40;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px 0 15px;
+  border-radius: 999px;
+  background: #263b48;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  box-shadow:
+    0 1px 2px #18253624,
+    0 10px 28px #18253633;
+  transition:
+    transform 160ms ease-out,
+    background-color 160ms ease-out;
+}
+.feedback-fab:hover {
+  background: #1b2c36;
+}
+.feedback-fab:active {
+  transform: scale(0.97);
+}
+.feedback-fab:focus-visible {
+  outline: 2px solid #263b48;
+  outline-offset: 3px;
+}
+@media (min-width: 768px) {
+  /* Clear the atlas footer line. */
+  body:has(.studio-footer) .feedback-fab {
+    bottom: 52px;
+  }
+}
+@media (max-width: 767px) {
+  .feedback-fab {
+    min-height: 40px;
+    padding: 0 14px 0 12px;
+    font-size: 0.75rem;
+  }
+  /* Let the last item of a study session scroll clear of the button. */
+  .study:not(:has(.app-tab-bar)) .study-main {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+  /* Sit above the mobile tab bar whenever it is shown. */
+  body:has(.app-tab-bar) .feedback-fab {
+    bottom: calc(80px + env(safe-area-inset-bottom));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .feedback-fab {
+    transition: none;
+  }
+}

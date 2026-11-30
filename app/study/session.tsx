@@ -12,6 +12,7 @@ import { categoryLabel, deckName, t, vertebralBoneName, type StudyLanguage } fro
 import { structureName } from "./structure-glossary";
 import { VERTEBRAL_DECK_ID, vertebralKind } from "@/lib/flashcards/vertebrae";
 import isolatedVertebralImages from "@/public/cards/vertebrae/catalog.json";
+import { useFeedbackContext } from "../feedback-button";
 
 const vertebralImages: Record<string, CardImage[]> = isolatedVertebralImages;
 
@@ -394,6 +395,8 @@ export function Session({
           ),
         )
       : "";
+
+  useFeedbackContext(structure ? `Card: ${structure.en}` : "", 2);
 
   return (
     <div className={game === "choice" ? "session is-choice" : "session"}>

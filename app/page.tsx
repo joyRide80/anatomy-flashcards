@@ -31,6 +31,7 @@ import {
 } from "@/components/ui/combobox";
 import AnatomyScene from "./scene";
 import { AppTabBar } from "./app-tab-bar";
+import { useFeedbackContext } from "./feedback-button";
 import {
   DEFAULT_LIGHTING,
   DEFAULT_VISIBLE,
@@ -375,6 +376,7 @@ export default function Home() {
   };
   const setLight = (key: keyof Lighting, value: number) =>
     setLighting((current) => ({ ...current, [key]: value }));
+  useFeedbackContext(selected ? `Selected: ${selected.name}` : "", 1);
   return (
     <main className={`studio${studyExplore ? " study-explore" : ""}`}>
       {atlas && (

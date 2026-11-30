@@ -17,6 +17,7 @@ import { Library } from "./library";
 import { Session } from "./session";
 import { STUDY_LANGUAGES, type StudyLanguage, t } from "./language";
 import { AppTabBar } from "../app-tab-bar";
+import { useFeedbackContext } from "../feedback-button";
 
 const empty: LearningSnapshot = { events: [], selections: [], legacyDecks: [] };
 type SyncState = { kind: "local" | "syncing" | "synced" | "error"; message: string };
@@ -221,6 +222,10 @@ export default function StudyPage() {
     return progressFor(event.deckId, (await store.read()).events);
   };
   const decks = useMemo(() => (catalog ? curatedDecks(catalog) : []), [catalog]);
+
+  useFeedbackContext(
+    screen ? `Session: ${screen.deck.name}` : libraryTab === "mine" ? "My learning" : "Discover decks",
+  );
 
   return (
     <div className="study">
