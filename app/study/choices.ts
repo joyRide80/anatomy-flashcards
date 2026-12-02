@@ -1,7 +1,7 @@
 import { normalizeLatin } from "@/lib/flashcards/latin";
 import type { Category } from "@/lib/flashcards/types";
 
-export type Game = "recall" | "choice";
+export type Game = "recall" | "choice" | "point";
 
 export interface ChoiceOption {
   id: string;

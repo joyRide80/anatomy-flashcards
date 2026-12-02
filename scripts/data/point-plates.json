@@ -1,0 +1,2201 @@
+{
+  "minTargetShare": 0.003,
+  "plates": [
+    {
+      "id": "muscles-shoulder-anterior",
+      "view": "anterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-shoulder-posterior",
+      "view": "posterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-shoulder-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-arm-anterior",
+      "view": "anterior",
+      "frame": [
+        "humerus",
+        "scapula"
+      ],
+      "side": "right",
+      "peel": 2
+    },
+    {
+      "id": "muscles-arm-posterior",
+      "view": "posterior",
+      "frame": [
+        "humerus",
+        "scapula"
+      ],
+      "side": "right",
+      "peel": 2
+    },
+    {
+      "id": "muscles-forearm-anterior",
+      "view": "anterior",
+      "frame": [
+        "radius",
+        "ulna"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-forearm-posterior",
+      "view": "posterior",
+      "frame": [
+        "radius",
+        "ulna"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-forearm-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "radius",
+        "ulna"
+      ],
+      "side": "right"
+    },
+    {
+      "id": "muscles-hand-anterior",
+      "view": "anterior",
+      "frame": [
+        "first-metacarpal-bone",
+        "fifth-metacarpal-bone",
+        "distal-phalanx-of-middle-finger",
+        "distal-phalanx-of-thumb",
+        "scaphoid",
+        "pisiform"
+      ],
+      "side": "right",
+      "peel": 3,
+      "margin": 1.3
+    },
+    {
+      "id": "muscles-hand-posterior",
+      "view": "posterior",
+      "frame": [
+        "first-metacarpal-bone",
+        "fifth-metacarpal-bone",
+        "distal-phalanx-of-middle-finger",
+        "distal-phalanx-of-thumb",
+        "scaphoid",
+        "pisiform"
+      ],
+      "side": "right",
+      "peel": 3,
+      "margin": 1.3
+    },
+    {
+      "id": "muscles-hip-anterior",
+      "view": "anterior",
+      "frame": [
+        "hip-bone",
+        "femur"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-hip-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "hip-bone",
+        "femur"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-hip-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "hip-bone",
+        "femur"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-hip-posterior",
+      "view": "posterior",
+      "frame": [
+        "hip-bone",
+        "femur"
+      ],
+      "side": "right",
+      "peel": 5
+    },
+    {
+      "id": "muscles-leg-anterior",
+      "view": "anterior",
+      "frame": [
+        "tibia",
+        "fibula"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-leg-posterior",
+      "view": "posterior",
+      "frame": [
+        "tibia",
+        "fibula"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-leg-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "tibia",
+        "fibula"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-leg-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "tibia",
+        "fibula"
+      ],
+      "side": "right",
+      "peel": 3
+    },
+    {
+      "id": "muscles-foot-superior",
+      "view": "superior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "peel": 3,
+      "margin": 1.3,
+      "within": true
+    },
+    {
+      "id": "muscles-foot-inferior",
+      "view": "inferior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "peel": 3,
+      "margin": 1.3,
+      "within": true
+    },
+    {
+      "id": "muscles-trunk-anterior",
+      "view": "anterior",
+      "frame": [
+        "sternum",
+        "hip-bone",
+        "twelfth-rib",
+        "first-rib"
+      ],
+      "peel": 3
+    },
+    {
+      "id": "muscles-trunk-posterior",
+      "view": "posterior",
+      "frame": [
+        "sternum",
+        "hip-bone",
+        "twelfth-rib",
+        "first-rib"
+      ],
+      "peel": 3
+    },
+    {
+      "id": "muscles-trunk-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "sternum",
+        "hip-bone",
+        "twelfth-rib",
+        "first-rib"
+      ],
+      "peel": 3
+    },
+    {
+      "id": "muscles-neck-anterior",
+      "view": "anterior",
+      "frame": [
+        "hyoid-bone",
+        "third-cervical-vertebra",
+        "seventh-cervical-vertebra",
+        "manubrium",
+        "mandible"
+      ],
+      "peel": 3
+    },
+    {
+      "id": "muscles-neck-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "hyoid-bone",
+        "third-cervical-vertebra",
+        "seventh-cervical-vertebra",
+        "manubrium",
+        "mandible"
+      ],
+      "peel": 3
+    },
+    {
+      "id": "muscles-neck-posterior",
+      "view": "posterior",
+      "frame": [
+        "hyoid-bone",
+        "third-cervical-vertebra",
+        "seventh-cervical-vertebra",
+        "manubrium",
+        "mandible"
+      ],
+      "peel": 3
+    },
+    {
+      "id": "muscles-face-anterior",
+      "view": "anterior",
+      "frame": [
+        "frontal-bone",
+        "mandible",
+        "zygomatic-bone",
+        "nasal-bone"
+      ],
+      "peel": 3,
+      "margin": 1.3
+    },
+    {
+      "id": "muscles-face-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "frontal-bone",
+        "mandible",
+        "zygomatic-bone",
+        "nasal-bone"
+      ],
+      "peel": 3,
+      "margin": 1.3
+    },
+    {
+      "id": "muscles-skull-inferior",
+      "view": "inferior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "peel": 2
+    },
+    {
+      "id": "muscles-jaw-deep-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "frontal-bone",
+        "mandible",
+        "zygomatic-bone",
+        "nasal-bone"
+      ],
+      "peel": 3,
+      "margin": 1.3,
+      "hide": [
+        "mandible",
+        "zygomatic-bone"
+      ]
+    },
+    {
+      "id": "muscles-jaw-deep-inferior",
+      "view": "inferior",
+      "frame": [
+        "frontal-bone",
+        "mandible",
+        "zygomatic-bone",
+        "nasal-bone"
+      ],
+      "peel": 3,
+      "margin": 1.3,
+      "hide": [
+        "mandible",
+        "zygomatic-bone"
+      ]
+    },
+    {
+      "id": "muscles-nose-anterior",
+      "view": "anterior",
+      "frame": [
+        "nasal-bone",
+        "maxilla"
+      ],
+      "peel": 2,
+      "margin": 1.5
+    },
+    {
+      "id": "muscles-jaw-floor-inferior",
+      "view": "inferior",
+      "frame": [
+        "mandible",
+        "hyoid-bone"
+      ],
+      "peel": 4,
+      "margin": 1.3
+    },
+    {
+      "id": "bones-upper-limb-anterior",
+      "view": "anterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus",
+        "radius",
+        "ulna",
+        "third-metacarpal-bone"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.15
+    },
+    {
+      "id": "bones-upper-limb-posterior",
+      "view": "posterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus",
+        "radius",
+        "ulna",
+        "third-metacarpal-bone"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.15
+    },
+    {
+      "id": "bones-hand-anterior",
+      "view": "anterior",
+      "frame": [
+        "first-metacarpal-bone",
+        "fifth-metacarpal-bone",
+        "distal-phalanx-of-middle-finger",
+        "distal-phalanx-of-thumb",
+        "scaphoid",
+        "pisiform"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2
+    },
+    {
+      "id": "bones-hand-posterior",
+      "view": "posterior",
+      "frame": [
+        "first-metacarpal-bone",
+        "fifth-metacarpal-bone",
+        "distal-phalanx-of-middle-finger",
+        "distal-phalanx-of-thumb",
+        "scaphoid",
+        "pisiform"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2
+    },
+    {
+      "id": "bones-wrist-anterior",
+      "view": "anterior",
+      "frame": [
+        "scaphoid",
+        "lunate",
+        "triquetral",
+        "pisiform",
+        "trapezium",
+        "trapezoid",
+        "capitate",
+        "hamate"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 2
+    },
+    {
+      "id": "bones-wrist-posterior",
+      "view": "posterior",
+      "frame": [
+        "scaphoid",
+        "lunate",
+        "triquetral",
+        "pisiform",
+        "trapezium",
+        "trapezoid",
+        "capitate",
+        "hamate"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 2
+    },
+    {
+      "id": "bones-lower-limb-anterior",
+      "view": "anterior",
+      "frame": [
+        "hip-bone",
+        "femur",
+        "tibia",
+        "fibula",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.15
+    },
+    {
+      "id": "bones-lower-limb-posterior",
+      "view": "posterior",
+      "frame": [
+        "hip-bone",
+        "femur",
+        "tibia",
+        "fibula",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.15
+    },
+    {
+      "id": "bones-foot-superior",
+      "view": "superior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2,
+      "within": true
+    },
+    {
+      "id": "bones-foot-inferior",
+      "view": "inferior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2,
+      "within": true
+    },
+    {
+      "id": "bones-foot-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2,
+      "within": true
+    },
+    {
+      "id": "bones-foot-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2,
+      "within": true
+    },
+    {
+      "id": "bones-tarsus-superior",
+      "view": "superior",
+      "frame": [
+        "calcaneus",
+        "talus",
+        "navicular-bone-of-foot",
+        "cuboid-bone",
+        "medial-cuneiform-bone",
+        "lateral-cuneiform-bone"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.6,
+      "within": true
+    },
+    {
+      "id": "bones-tarsus-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "calcaneus",
+        "talus",
+        "navicular-bone-of-foot",
+        "cuboid-bone",
+        "medial-cuneiform-bone",
+        "lateral-cuneiform-bone"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.6,
+      "within": true
+    },
+    {
+      "id": "bones-toes-superior",
+      "view": "superior",
+      "frame": [
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe",
+        "proximal-phalanx-of-second-toe",
+        "proximal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.5,
+      "within": true
+    },
+    {
+      "id": "bones-fingers-anterior",
+      "view": "anterior",
+      "frame": [
+        "distal-phalanx-of-little-finger",
+        "distal-phalanx-of-index-finger",
+        "proximal-phalanx-of-ring-finger",
+        "proximal-phalanx-of-little-finger"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.5
+    },
+    {
+      "id": "bones-fingers-posterior",
+      "view": "posterior",
+      "frame": [
+        "distal-phalanx-of-little-finger",
+        "distal-phalanx-of-index-finger",
+        "proximal-phalanx-of-ring-finger",
+        "proximal-phalanx-of-little-finger"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.5
+    },
+    {
+      "id": "bones-knee-anterior",
+      "view": "anterior",
+      "frame": [
+        "patella"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 6
+    },
+    {
+      "id": "bones-knee-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "patella"
+      ],
+      "side": "right",
+      "layers": [
+        "bone"
+      ],
+      "margin": 6
+    },
+    {
+      "id": "bones-sternum-anterior",
+      "view": "anterior",
+      "frame": [
+        "sternum"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.4
+    },
+    {
+      "id": "bones-orbit-anterior",
+      "view": "anterior",
+      "frame": [
+        "lacrimal",
+        "nasal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 3
+    },
+    {
+      "id": "bones-orbit-right-anterolateral",
+      "view": "right anterolateral",
+      "frame": [
+        "lacrimal",
+        "nasal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 3
+    },
+    {
+      "id": "bones-vomer-inferior",
+      "view": "inferior",
+      "frame": [
+        "vomer"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 3,
+      "hide": [
+        "mandible"
+      ]
+    },
+    {
+      "id": "bones-thorax-anterior",
+      "view": "anterior",
+      "frame": [
+        "sternum",
+        "first-rib",
+        "eighth-rib",
+        "twelfth-rib"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2
+    },
+    {
+      "id": "bones-thorax-posterior",
+      "view": "posterior",
+      "frame": [
+        "sternum",
+        "first-rib",
+        "eighth-rib",
+        "twelfth-rib"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2
+    },
+    {
+      "id": "bones-thorax-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "sternum",
+        "first-rib",
+        "eighth-rib",
+        "twelfth-rib"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.2
+    },
+    {
+      "id": "bones-pelvis-anterior",
+      "view": "anterior",
+      "frame": [
+        "hip-bone",
+        "sacrum",
+        "coccyx"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-pelvis-posterior",
+      "view": "posterior",
+      "frame": [
+        "hip-bone",
+        "sacrum",
+        "coccyx"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-cervical-posterior",
+      "view": "posterior",
+      "frame": [
+        "atlas",
+        "seventh-cervical-vertebra"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.4
+    },
+    {
+      "id": "bones-cervical-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "atlas",
+        "seventh-cervical-vertebra"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.4
+    },
+    {
+      "id": "bones-cervical-anterior",
+      "view": "anterior",
+      "frame": [
+        "atlas",
+        "seventh-cervical-vertebra"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.4
+    },
+    {
+      "id": "bones-thoracic-spine-posterior",
+      "view": "posterior",
+      "frame": [
+        "first-thoracic-vertebra",
+        "twelfth-thoracic-vertebra"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-thoracic-spine-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "first-thoracic-vertebra",
+        "twelfth-thoracic-vertebra"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-lumbar-posterior",
+      "view": "posterior",
+      "frame": [
+        "first-lumbar-vertebra",
+        "sacrum"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-lumbar-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "first-lumbar-vertebra",
+        "sacrum"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-lumbar-anterior",
+      "view": "anterior",
+      "frame": [
+        "first-lumbar-vertebra",
+        "sacrum"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-skull-anterior",
+      "view": "anterior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.25
+    },
+    {
+      "id": "bones-skull-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.25
+    },
+    {
+      "id": "bones-skull-posterior",
+      "view": "posterior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.25
+    },
+    {
+      "id": "bones-skull-inferior",
+      "view": "inferior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.25
+    },
+    {
+      "id": "bones-skull-superior",
+      "view": "superior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.25
+    },
+    {
+      "id": "bones-skull-inside-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.25,
+      "side": "right"
+    },
+    {
+      "id": "bones-face-anterior",
+      "view": "anterior",
+      "frame": [
+        "frontal-bone",
+        "mandible",
+        "zygomatic-bone",
+        "nasal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.4
+    },
+    {
+      "id": "bones-face-right-anterolateral",
+      "view": "right anterolateral",
+      "frame": [
+        "frontal-bone",
+        "mandible",
+        "zygomatic-bone",
+        "nasal-bone"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.4
+    },
+    {
+      "id": "bones-ear-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "malleus",
+        "incus",
+        "stapes"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 3,
+      "minimum": 0.02,
+      "hide": [
+        "temporal-bone"
+      ]
+    },
+    {
+      "id": "bones-ear-anterior",
+      "view": "anterior",
+      "frame": [
+        "malleus",
+        "incus",
+        "stapes"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 3,
+      "minimum": 0.02,
+      "hide": [
+        "temporal-bone"
+      ]
+    },
+    {
+      "id": "bones-neck-anterior",
+      "view": "anterior",
+      "frame": [
+        "hyoid-bone",
+        "third-cervical-vertebra",
+        "seventh-cervical-vertebra",
+        "manubrium",
+        "mandible"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "bones-neck-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "hyoid-bone",
+        "third-cervical-vertebra",
+        "seventh-cervical-vertebra",
+        "manubrium",
+        "mandible"
+      ],
+      "layers": [
+        "bone"
+      ],
+      "margin": 1.3
+    },
+    {
+      "id": "joints-shoulder-anterior",
+      "view": "anterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-shoulder-posterior",
+      "view": "posterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-elbow-anterior",
+      "view": "anterior",
+      "frame": [
+        "humerus",
+        "radius",
+        "ulna"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 0.55,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-elbow-posterior",
+      "view": "posterior",
+      "frame": [
+        "humerus",
+        "radius",
+        "ulna"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 0.55,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-elbow-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "humerus",
+        "radius",
+        "ulna"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 0.55,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-elbow-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "humerus",
+        "radius",
+        "ulna"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 0.55,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-wrist-anterior",
+      "view": "anterior",
+      "frame": [
+        "scaphoid",
+        "lunate",
+        "triquetral",
+        "pisiform",
+        "trapezium",
+        "trapezoid",
+        "capitate",
+        "hamate"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.8,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-wrist-posterior",
+      "view": "posterior",
+      "frame": [
+        "scaphoid",
+        "lunate",
+        "triquetral",
+        "pisiform",
+        "trapezium",
+        "trapezoid",
+        "capitate",
+        "hamate"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.8,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-hand-anterior",
+      "view": "anterior",
+      "frame": [
+        "first-metacarpal-bone",
+        "fifth-metacarpal-bone",
+        "distal-phalanx-of-middle-finger",
+        "distal-phalanx-of-thumb",
+        "scaphoid",
+        "pisiform"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-hand-posterior",
+      "view": "posterior",
+      "frame": [
+        "first-metacarpal-bone",
+        "fifth-metacarpal-bone",
+        "distal-phalanx-of-middle-finger",
+        "distal-phalanx-of-thumb",
+        "scaphoid",
+        "pisiform"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-hip-anterior",
+      "view": "anterior",
+      "frame": [
+        "hip-bone",
+        "femur"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 0.8,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-hip-posterior",
+      "view": "posterior",
+      "frame": [
+        "hip-bone",
+        "femur"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 0.8,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-knee-anterior",
+      "view": "anterior",
+      "frame": [
+        "patella"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 5,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-knee-posterior",
+      "view": "posterior",
+      "frame": [
+        "patella"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 5,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-knee-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "patella"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 5,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-knee-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "patella"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 5,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-ankle-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "talus",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.6,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-ankle-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "talus",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.6,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-ankle-posterior",
+      "view": "posterior",
+      "frame": [
+        "talus",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.6,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-ankle-anterior",
+      "view": "anterior",
+      "frame": [
+        "talus",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.6,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-foot-superior",
+      "view": "superior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "within": true,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-foot-inferior",
+      "view": "inferior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "within": true,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-pelvis-anterior",
+      "view": "anterior",
+      "frame": [
+        "hip-bone",
+        "sacrum",
+        "coccyx"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-pelvis-posterior",
+      "view": "posterior",
+      "frame": [
+        "hip-bone",
+        "sacrum",
+        "coccyx"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-cervical-posterior",
+      "view": "posterior",
+      "frame": [
+        "atlas",
+        "seventh-cervical-vertebra"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.4,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-cervical-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "atlas",
+        "seventh-cervical-vertebra"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.4,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-cervical-anterior",
+      "view": "anterior",
+      "frame": [
+        "atlas",
+        "seventh-cervical-vertebra"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.4,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-thoracic-spine-posterior",
+      "view": "posterior",
+      "frame": [
+        "first-thoracic-vertebra",
+        "twelfth-thoracic-vertebra"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-thoracic-spine-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "first-thoracic-vertebra",
+        "twelfth-thoracic-vertebra"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-lumbar-posterior",
+      "view": "posterior",
+      "frame": [
+        "first-lumbar-vertebra",
+        "sacrum"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-lumbar-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "first-lumbar-vertebra",
+        "sacrum"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-lumbar-anterior",
+      "view": "anterior",
+      "frame": [
+        "first-lumbar-vertebra",
+        "sacrum"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-thorax-anterior",
+      "view": "anterior",
+      "frame": [
+        "sternum",
+        "first-rib",
+        "eighth-rib",
+        "twelfth-rib"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-thorax-posterior",
+      "view": "posterior",
+      "frame": [
+        "sternum",
+        "first-rib",
+        "eighth-rib",
+        "twelfth-rib"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.2,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-skull-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.25,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "joints-skull-inferior",
+      "view": "inferior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "bone",
+        "joint"
+      ],
+      "peel": 2,
+      "margin": 1.25,
+      "minTargetShare": 0.0015
+    },
+    {
+      "id": "arteries-head-anterior",
+      "view": "anterior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-head-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-head-inferior",
+      "view": "inferior",
+      "frame": [
+        "frontal-bone",
+        "occipital-bone",
+        "mandible",
+        "parietal-bone"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-neck-anterior",
+      "view": "anterior",
+      "frame": [
+        "hyoid-bone",
+        "third-cervical-vertebra",
+        "seventh-cervical-vertebra",
+        "manubrium",
+        "mandible"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-neck-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "hyoid-bone",
+        "third-cervical-vertebra",
+        "seventh-cervical-vertebra",
+        "manubrium",
+        "mandible"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-trunk-anterior",
+      "view": "anterior",
+      "frame": [
+        "sternum",
+        "hip-bone",
+        "twelfth-rib",
+        "first-rib"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-trunk-posterior",
+      "view": "posterior",
+      "frame": [
+        "sternum",
+        "hip-bone",
+        "twelfth-rib",
+        "first-rib"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-thorax-anterior",
+      "view": "anterior",
+      "frame": [
+        "sternum",
+        "first-rib",
+        "eighth-rib",
+        "twelfth-rib"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-thorax-right-lateral",
+      "view": "right lateral",
+      "frame": [
+        "sternum",
+        "first-rib",
+        "eighth-rib",
+        "twelfth-rib"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-upper-limb-anterior",
+      "view": "anterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus",
+        "radius",
+        "ulna",
+        "third-metacarpal-bone"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.15,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-upper-limb-posterior",
+      "view": "posterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus",
+        "radius",
+        "ulna",
+        "third-metacarpal-bone"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.15,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-shoulder-anterior",
+      "view": "anterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-shoulder-posterior",
+      "view": "posterior",
+      "frame": [
+        "clavicle",
+        "scapula",
+        "humerus"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-forearm-anterior",
+      "view": "anterior",
+      "frame": [
+        "radius",
+        "ulna"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-hand-anterior",
+      "view": "anterior",
+      "frame": [
+        "first-metacarpal-bone",
+        "fifth-metacarpal-bone",
+        "distal-phalanx-of-middle-finger",
+        "distal-phalanx-of-thumb",
+        "scaphoid",
+        "pisiform"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-pelvis-anterior",
+      "view": "anterior",
+      "frame": [
+        "hip-bone",
+        "sacrum",
+        "coccyx"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-lower-limb-anterior",
+      "view": "anterior",
+      "frame": [
+        "hip-bone",
+        "femur",
+        "tibia",
+        "fibula",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.15,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-lower-limb-posterior",
+      "view": "posterior",
+      "frame": [
+        "hip-bone",
+        "femur",
+        "tibia",
+        "fibula",
+        "calcaneus"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.15,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-foot-superior",
+      "view": "superior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "within": true,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-foot-inferior",
+      "view": "inferior",
+      "frame": [
+        "calcaneus",
+        "first-metatarsal-bone",
+        "fifth-metatarsal-bone",
+        "distal-phalanx-of-big-toe",
+        "distal-phalanx-of-little-toe"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "within": true,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-brain-inferior",
+      "view": "inferior",
+      "frame": [
+        "basilar-artery",
+        "anterior-cerebral-artery",
+        "posterior-communicating-artery",
+        "anterior-communicating-artery"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-brain-superior",
+      "view": "superior",
+      "frame": [
+        "basilar-artery",
+        "anterior-cerebral-artery",
+        "posterior-communicating-artery",
+        "anterior-communicating-artery"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 1.3,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-viscera-anterior",
+      "view": "anterior",
+      "frame": [
+        "celiac-trunk",
+        "superior-mesenteric-artery",
+        "renal-artery",
+        "inferior-mesenteric-artery"
+      ],
+      "layers": [
+        "artery"
+      ],
+      "peel": 3,
+      "margin": 1.3,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-arm-anterior",
+      "view": "anterior",
+      "frame": [
+        "humerus",
+        "scapula"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-arm-posterior",
+      "view": "posterior",
+      "frame": [
+        "humerus",
+        "scapula"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-thigh-anterior",
+      "view": "anterior",
+      "frame": [
+        "femur"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-thigh-posterior",
+      "view": "posterior",
+      "frame": [
+        "femur"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-thigh-left-lateral",
+      "view": "left lateral",
+      "frame": [
+        "femur"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-knee-posterior",
+      "view": "posterior",
+      "frame": [
+        "patella"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "margin": 6,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-leg-anterior",
+      "view": "anterior",
+      "frame": [
+        "tibia",
+        "fibula"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    },
+    {
+      "id": "arteries-leg-posterior",
+      "view": "posterior",
+      "frame": [
+        "tibia",
+        "fibula"
+      ],
+      "side": "right",
+      "layers": [
+        "artery"
+      ],
+      "peel": 2,
+      "ghostBones": true,
+      "minTargetShare": 0.0008
+    }
+  ]
+}

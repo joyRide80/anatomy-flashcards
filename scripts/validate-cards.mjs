@@ -58,9 +58,14 @@ assert.deepEqual(orphans, [], "Unreferenced card images");
 // The vertebral deck has isolated views; the main catalogue keeps its
 // contextual views for the whole-body and custom decks.
 const isolated = JSON.parse(
-  await readFile(new URL("../public/cards/vertebrae/catalog.json", import.meta.url)),
+  await readFile(
+    new URL("../public/cards/vertebrae/catalog.json", import.meta.url),
+  ),
 );
-const vertebralIds = catalog.structures.filter(vertebralKind).map((s) => s.id).sort();
+const vertebralIds = catalog.structures
+  .filter(vertebralKind)
+  .map((s) => s.id)
+  .sort();
 assert.deepEqual(Object.keys(isolated).sort(), vertebralIds);
 const isolatedFiles = new Set();
 for (const [id, images] of Object.entries(isolated)) {
@@ -72,8 +77,9 @@ for (const [id, images] of Object.entries(isolated)) {
   }
 }
 assert.deepEqual(
-  (await readdir(new URL("../public/cards/vertebrae/", import.meta.url)))
-    .filter((name) => name.endsWith(".webp") && !isolatedFiles.has(name)),
+  (
+    await readdir(new URL("../public/cards/vertebrae/", import.meta.url))
+  ).filter((name) => name.endsWith(".webp") && !isolatedFiles.has(name)),
   [],
   "Unreferenced isolated vertebra images",
 );
@@ -124,6 +130,89 @@ const deck = catalog.structures.slice(0, 3);
 assert.equal(pickNext(deck, {}, t, 0), null);
 assert.equal(pickNext(deck, {}, t, 5).kind, "learn");
 
+// "Point to it" plates: every pixel of an ID map must name a mesh on its plate.
+const { inflateSync } = await import("node:zlib");
+/** Decodes the 8-bit RGBA PNGs a canvas writes. */
+function decodePng(buffer) {
+  assert.equal(buffer.toString("latin1", 1, 4), "PNG");
+  let offset = 8;
+  let width = 0;
+  let height = 0;
+  const data = [];
+  while (offset < buffer.length) {
+    const length = buffer.readUInt32BE(offset);
+    const type = buffer.toString("latin1", offset + 4, offset + 8);
+    const body = buffer.subarray(offset + 8, offset + 8 + length);
+    if (type === "IHDR") {
+      width = body.readUInt32BE(0);
+      height = body.readUInt32BE(4);
+      assert.ok(
+        body[8] === 8 && body[9] === 6 && body[12] === 0,
+        "ID map must be 8-bit RGBA, not interlaced",
+      );
+    } else if (type === "IDAT") data.push(body);
+    offset += 12 + length;
+  }
+  const raw = inflateSync(Buffer.concat(data));
+  const stride = width * 4;
+  const out = Buffer.alloc(stride * height);
+  for (let y = 0; y < height; y++) {
+    const filter = raw[y * (stride + 1)];
+    for (let x = 0; x < stride; x++) {
+      const v = raw[y * (stride + 1) + 1 + x];
+      const a = x >= 4 ? out[y * stride + x - 4] : 0;
+      const b = y ? out[(y - 1) * stride + x] : 0;
+      const c = x >= 4 && y ? out[(y - 1) * stride + x - 4] : 0;
+      const p = a + b - c;
+      const pa = Math.abs(p - a);
+      const pb = Math.abs(p - b);
+      const pc = Math.abs(p - c);
+      const predictor = [
+        0,
+        a,
+        b,
+        (a + b) >> 1,
+        pa <= pb && pa <= pc ? a : pb <= pc ? b : c,
+      ][filter];
+      out[y * stride + x] = (v + predictor) & 0xff;
+    }
+  }
+  return { width, height, pixels: out };
+}
+
+const plates = JSON.parse(
+  await readFile(
+    new URL("../public/cards/plates/catalog.json", import.meta.url),
+  ),
+).plates;
+const structureIds = new Set(catalog.structures.map((s) => s.id));
+for (const plate of plates) {
+  await access(new URL(`../public${plate.image}`, import.meta.url));
+  assert.ok(
+    plate.parts.every((p) => meshes.has(p)),
+    `${plate.id} parts`,
+  );
+  assert.ok(
+    Object.keys(plate.targets).length,
+    `${plate.id} has nothing to point at`,
+  );
+  for (const id of Object.keys(plate.targets))
+    assert.ok(structureIds.has(id), `${plate.id} target ${id}`);
+  const map = decodePng(
+    await readFile(new URL(`../public${plate.idMap}`, import.meta.url)),
+  );
+  assert.ok(
+    map.width === plate.size && map.height === plate.size,
+    `${plate.id} ID map size`,
+  );
+  for (let i = 0; i < map.pixels.length; i += 4)
+    assert.ok(
+      map.pixels[i] + map.pixels[i + 1] * 256 <= plate.parts.length &&
+        map.pixels[i + 2] === 0,
+      `${plate.id} ID map has a pixel outside its parts`,
+    );
+}
+
 console.log(
-  `Validated ${catalog.structures.length} structures, ${catalog.groups.length} groups, ${files.length} images.`,
+  `Validated ${catalog.structures.length} structures, ${catalog.groups.length} groups, ${files.length} images, ${plates.length} point plates.`,
 );

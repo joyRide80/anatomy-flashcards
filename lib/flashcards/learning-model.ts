@@ -7,7 +7,7 @@ export interface LearningEvent {
   deckId: string;
   at: number;
   action: Grade | "introduce" | "import";
-  mode: "recall" | "choice" | "migration";
+  mode: "recall" | "choice" | "point" | "migration";
   /** Preserves the scheduling state when importing the previous app. */
   initialState?: CardState;
   schedulerVersion: 1;
@@ -38,7 +38,7 @@ export function validEvent(value: unknown): value is LearningEvent {
     e.at <= 0 ||
     e.schedulerVersion !== 1 ||
     !["again", "hard", "good", "easy", "introduce", "import"].includes(e.action) ||
-    !["recall", "choice", "migration"].includes(e.mode)
+    !["recall", "choice", "point", "migration"].includes(e.mode)
   )
     return false;
   if (e.action !== "import") return true;

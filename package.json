@@ -12,6 +12,7 @@
     "cards:latin": "node scripts/fetch-latin-terms.mjs",
     "cards:catalog": "node scripts/build-card-catalog.mjs",
     "cards:render": "node scripts/render-cards.mjs",
+    "cards:plates": "node scripts/render-plates.mjs",
     "cards:validate": "node scripts/validate-cards.mjs",
     "learning:validate": "node scripts/validate-learning.mjs && node scripts/validate-learning-sync.mjs",
     "learning:browser": "node scripts/validate-learning-browser.mjs"

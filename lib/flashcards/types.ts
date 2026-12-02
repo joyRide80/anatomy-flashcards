@@ -84,3 +84,26 @@ export interface ReviewLog {
   interval: number;
   due: number;
 }
+
+/** An unhighlighted regional picture for "point to it" cards, with a per-pixel map of what is drawn where. */
+export interface PointPlate {
+  id: string;
+  /** The definition this plate was peeled from, when it is one of several layers. */
+  group?: string;
+  /** Anatomical viewing direction, e.g. "anterior". */
+  view: string;
+  /** The picture shown to the learner. */
+  image: string;
+  /** Lossless PNG; a pixel's red + 256 × green is a 1-based index into `parts`, 0 is background. */
+  idMap: string;
+  size: number;
+  /** Atlas mesh ids drawn on the plate. */
+  parts: string[];
+  /** Catalogue structures large enough to tap here, with their visible pixel count. */
+  targets: Record<string, number>;
+}
+
+export interface PlateCatalog {
+  version: 1;
+  plates: PointPlate[];
+}

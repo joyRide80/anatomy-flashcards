@@ -63,8 +63,11 @@ Card images are pre-rendered from the 3D atlas. To regenerate them:
 npm run cards:latin     # optional: refresh Latin terms (TA98 + Wikidata), needs network
 npm run cards:catalog   # build public/cards/catalog.json
 npm run cards:render    # render public/cards/img/*.webp with headless Chromium (add --force to redo all)
+npm run cards:plates    # render the "point to it" plates in public/cards/plates/
 npm run cards:validate
 ```
+
+"Point to it" cards show an unlabelled plate and ask the learner to tap a named structure. Each plate is a picture plus a lossless ID map that records which atlas mesh is drawn at every pixel. Regional plates are defined in `scripts/data/point-plates.json`, and layered regions are peeled automatically. Any deck card that no regional plate shows well enough gets its own close-up. The render prints, per deck, which cards still have no plate.
 
 Latin terms come from Terminologia Anatomica 1998 (via [ta98-sqlite](https://github.com/mhalle/ta98-sqlite)) and Wikidata, with rules for numbered series such as ribs, vertebrae, and phalanges. Flashcards still teach the previous bone, muscle, and ligament selection where a Z-Anatomy mesh shares that name.
 
